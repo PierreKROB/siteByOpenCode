@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "title": "Les bienfaits d'une alimentation équilibrée au quotidien",
+    "slug": "bienfaits-alimentation-equilibree",
+    "content": "<p>Adopter une alimentation équilibrée est l'un des meilleurs investissements que vous puissiez faire pour votre santé à long terme. Dans cet article, nous explorons les principes fondamentaux d'une nutrition saine et comment les intégrer facilement dans votre routine quotidienne.</p><h2>Les bases d'une alimentation équilibrée</h2><p>Une alimentation équilibrée repose sur la variété et la modération. Il ne s'agit pas de supprimer des aliments, mais d'apprendre à les combiner intelligemment pour répondre aux besoins de votre corps.</p><h2>Les macronutriments essentiels</h2><p>Les glucides complexes, les protéines de qualité et les bonnes graisses doivent être présents à chaque repas dans des proportions adaptées à votre activité physique et à vos objectifs de santé.</p><h2>Conclusion</h2><p>N'attendez plus pour prendre soin de votre alimentation. Chaque petit changement compte et votre corps vous remerciera.</p>",
+    "cover_url": "",
+    "status": "published",
+    "published_at": "2026-05-15T10:00:00.000Z",
+    "tags": ["nutrition", "bien-être", "équilibre"],
+    "author": "Marie Dubois",
+    "excerpt": "Découvrez les principes fondamentaux d'une nutrition saine et comment les intégrer dans votre quotidien."
+  },
+  {
+    "id": "2",
+    "title": "Comment gérer ses repas en période de stress",
+    "slug": "gerer-repas-periode-stress",
+    "content": "<p>Le stress a un impact direct sur notre relation à l'alimentation. Que vous ayez tendance à manger plus ou moins sous l'effet du stress, il existe des stratégies simples pour maintenir une alimentation saine même dans les moments difficiles.</p><h2>L'impact du stress sur la digestion</h2><p>Le stress chronique perturbe notre système digestif et modifie notre rapport à la nourriture. Apprenez à reconnaître les signaux de votre corps.</p><h2>Des solutions pratiques</h2><p>La planification des repas, la respiration consciente avant de manger et le choix d'aliments riches en magnésium peuvent vous aider à traverser ces périodes plus sereinement.</p>",
+    "cover_url": "",
+    "status": "published",
+    "published_at": "2026-05-01T14:30:00.000Z",
+    "tags": ["stress", "alimentation", "bien-être"],
+    "author": "Marie Dubois",
+    "excerpt": "Des stratégies simples pour maintenir une alimentation saine même dans les moments de stress intense."
+  },
+  {
+    "id": "3",
+    "title": "Les meilleurs aliments pour booster votre immunité",
+    "slug": "aliments-booster-immunite",
+    "content": "<p>Notre système immunitaire est notre première ligne de défense contre les maladies. Une alimentation ciblée peut significativement renforcer nos défenses naturelles.</p><h2>Les vitamines essentielles</h2><p>La vitamine C, la vitamine D et le zinc sont parmi les nutriments les plus importants pour le bon fonctionnement de notre système immunitaire.</p><h2>Les aliments à privilégier</h2><p>Agrumes, légumes verts, fruits rouges, poissons gras et oléagineux sont vos alliés santé. Découvrez comment les intégrer facilement à vos menus.</p>",
+    "cover_url": "",
+    "status": "published",
+    "published_at": "2026-04-20T09:00:00.000Z",
+    "tags": ["immunité", "nutrition", "santé"],
+    "author": "Marie Dubois",
+    "excerpt": "Découvrez les aliments qui renforcent vos défenses naturelles et comment les intégrer à votre alimentation."
+  }
+]
